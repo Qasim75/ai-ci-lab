@@ -7,7 +7,7 @@ import numpy as np
 from app.orders import parse_orders
 
 
-def build_sample_orders(size: int = 250) -> list[dict[str, object]]:
+def build_sample_orders(size: int = 2000) -> list[dict[str, object]]:
     """Build deterministic sample orders for latency benchmarking."""
     return [
         {
@@ -21,7 +21,7 @@ def build_sample_orders(size: int = 250) -> list[dict[str, object]]:
 
 
 def measure_parse_orders(
-    iterations: int = 200, sample_size: int = 250
+    iterations: int = 200, sample_size: int = 2000
 ) -> dict[str, object]:
     """Measure parse_orders() across iterations and compute p95 latency."""
     sample_orders = build_sample_orders(size=sample_size)
