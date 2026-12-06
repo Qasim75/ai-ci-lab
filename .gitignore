@@ -1,0 +1,13 @@
+﻿.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+ml/build_history.csv
+ml/test_runs.csv
+ml/model.joblib
+perf/baseline.json
+perf/current.json
+risk_level.txt
+risk_comment.md
+quarantine.txt

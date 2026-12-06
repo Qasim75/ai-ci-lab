@@ -1,0 +1,6 @@
+﻿pytest==8.3.4
+flake8==7.1.1
+numpy>=1.26.4,<3.0
+pandas>=2.2.2,<3.0
+scikit-learn>=1.5.2,<2.0
+joblib>=1.4.2,<2.0
